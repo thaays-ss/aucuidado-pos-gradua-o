@@ -1,0 +1,98 @@
+/* AuCuidado — generated from tokens.json */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Fredoka:wght@500;600;700&display=swap");
+:root, [data-theme="light"] {
+  --brand-rosa: #F49CB8;
+  --brand-ceu: #8DD1F5;
+  --brand-lilas: #C4A8DC;
+  --brand-uva: #7B5DA8;
+  --brand-pink: #E4508C;
+  --brand-branco: #FCFCFC;
+  --brand-tinta: #33254A;
+  --surface-100: #FDFAFC;
+  --surface-200: #F6EEF6;
+  --surface-raised: #FFFFFF;
+  --line: #EADFEA;
+  --line-strong: #9A8AA8;
+  --ink: #33254A;
+  --ink-muted: #6A5A80;
+  --primary: #6B4C9A;
+  --on-primary: #FFFFFF;
+  --primary-soft: #EFE7F7;
+  --accent: #C2306E;
+  --on-accent: #FFFFFF;
+  --accent-soft: #FDEDF3;
+  --focus: #6B4C9A;
+  --success: #2E7D5B;
+  --warning: #8A5A00;
+  --danger: #B4400F;
+  --info: #2B6F96;
+  --shadow-card: 0 1px 2px rgba(51,37,74,0.06), 0 6px 16px rgba(51,37,74,0.07);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface-100: #1C1724;
+    --surface-200: #261F30;
+    --surface-raised: #2C2438;
+    --line: #3D3349;
+    --line-strong: #8E7FA0;
+    --ink: #F3EEF8;
+    --ink-muted: #C4B8D3;
+    --primary: #C4A8DC;
+    --on-primary: #1C1724;
+    --primary-soft: #3A2E4D;
+    --accent: #F49CB8;
+    --on-accent: #1C1724;
+    --accent-soft: #4A2638;
+    --focus: #C4A8DC;
+    --success: #7FD1A8;
+    --warning: #F2C14E;
+    --danger: #F4A27A;
+    --info: #8DD1F5;
+    --shadow-card: 0 1px 2px rgba(0,0,0,0.4);
+  }
+}
+[data-theme="dark"] {
+  --surface-100: #1C1724;
+  --surface-200: #261F30;
+  --surface-raised: #2C2438;
+  --line: #3D3349;
+  --line-strong: #8E7FA0;
+  --ink: #F3EEF8;
+  --ink-muted: #C4B8D3;
+  --primary: #C4A8DC;
+  --on-primary: #1C1724;
+  --primary-soft: #3A2E4D;
+  --accent: #F49CB8;
+  --on-accent: #1C1724;
+  --accent-soft: #4A2638;
+  --focus: #C4A8DC;
+  --success: #7FD1A8;
+  --warning: #F2C14E;
+  --danger: #F4A27A;
+  --info: #8DD1F5;
+  --shadow-card: 0 1px 2px rgba(0,0,0,0.4);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --font-display: "Fredoka", "Nunito", system-ui, sans-serif;
+  --font-body: "Nunito Sans", "Segoe UI", system-ui, sans-serif;
+}
+.display-xl { font-family: var(--font-display); font-size: 40px; line-height: 44px; font-weight: 700; }
+.display-lg { font-family: var(--font-display); font-size: 32px; line-height: 36px; font-weight: 700; }
+.title { font-family: var(--font-display); font-size: 22px; line-height: 28px; font-weight: 600; }
+.subtitle { font-family: var(--font-display); font-size: 17px; line-height: 24px; font-weight: 600; }
+.overline { font-family: var(--font-display); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
+.body-lg { font-family: var(--font-body); font-size: 17px; line-height: 26px; font-weight: 400; }
+.body { font-family: var(--font-body); font-size: 15px; line-height: 22px; font-weight: 400; }
+.body-strong { font-family: var(--font-body); font-size: 15px; line-height: 22px; font-weight: 700; }
+.caption { font-family: var(--font-body); font-size: 13px; line-height: 18px; font-weight: 400; }

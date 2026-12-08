@@ -1,0 +1,56 @@
+/* AuCuidado — componentes. Carregue depois de tokens.css. */
+/* AuCuidado — componentes. Classes com prefixo ac-. Valores sempre via tokens. */
+body { margin: 0; font-family: var(--font-body); font-size: 15px; line-height: 22px; background: var(--surface-100); color: var(--ink); }
+.ac-stage { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; padding: var(--space-4); }
+.ac-stage--col { flex-direction: column; align-items: stretch; max-width: 380px; }
+
+/* Botão */
+.ac-btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); font-family: var(--font-body); font-weight: 700; font-size: 15px; line-height: 20px; min-height: 48px; padding: 0 var(--space-6); border-radius: var(--radius-md); border: 2px solid transparent; cursor: pointer; text-decoration: none; }
+.ac-btn--primary { background: var(--primary); color: var(--on-primary); }
+.ac-btn--primary:hover { filter: brightness(1.08); }
+.ac-btn--secondary { background: transparent; color: var(--primary); border-color: var(--primary); }
+.ac-btn--secondary:hover { background: var(--primary-soft); }
+.ac-btn--accent { background: var(--accent); color: var(--on-accent); }
+.ac-btn--ghost { background: transparent; color: var(--primary); padding: 0 var(--space-3); }
+.ac-btn--ghost:hover { background: var(--primary-soft); }
+.ac-btn--sm { min-height: 36px; font-size: 13px; padding: 0 var(--space-4); border-radius: var(--radius-sm); }
+.ac-btn--block { width: 100%; }
+.ac-btn:focus-visible, .ac-input:focus-visible, .ac-tag:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.ac-btn:disabled, .ac-btn[aria-disabled="true"] { background: var(--surface-200); color: var(--ink-muted); border-color: transparent; cursor: not-allowed; filter: none; }
+
+/* Campo */
+.ac-field { display: flex; flex-direction: column; gap: var(--space-1); min-width: 0; }
+.ac-label { font-weight: 700; font-size: 15px; line-height: 22px; color: var(--ink); }
+.ac-input { font: inherit; color: var(--ink); background: var(--surface-raised); border: 1.5px solid var(--line-strong); border-radius: var(--radius-sm); min-height: 48px; padding: 0 var(--space-4); }
+.ac-input::placeholder { color: var(--ink-muted); }
+.ac-help { font-size: 13px; line-height: 18px; color: var(--ink-muted); }
+.ac-field--error .ac-input { border-color: var(--danger); border-width: 2px; }
+.ac-field--error .ac-help { color: var(--danger); font-weight: 600; }
+
+/* Tag */
+.ac-tag { display: inline-flex; align-items: center; gap: var(--space-1); font-weight: 700; font-size: 13px; line-height: 18px; padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--surface-200); color: var(--ink); }
+.ac-tag--primary { background: var(--primary-soft); color: var(--primary); }
+.ac-tag--accent { background: var(--accent-soft); color: var(--accent); }
+.ac-tag svg { width: 14px; height: 14px; flex: none; }
+
+/* Card do pet */
+.ac-petcard { display: grid; grid-template-columns: 64px 1fr; gap: var(--space-4); align-items: center; background: var(--surface-raised); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); padding: var(--space-4); max-width: 380px; }
+.ac-petcard__avatar { width: 64px; height: 64px; border-radius: var(--radius-pill); background: var(--brand-lilas); display: grid; place-items: center; font-family: var(--font-display); font-weight: 700; font-size: 28px; color: var(--brand-tinta); }
+.ac-petcard__body { min-width: 0; display: flex; flex-direction: column; gap: var(--space-1); }
+.ac-petcard__name { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 22px; line-height: 28px; color: var(--ink); }
+.ac-petcard__meta { margin: 0; font-size: 13px; line-height: 18px; color: var(--ink-muted); }
+.ac-petcard__tags { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-1); }
+
+/* Lembrete */
+.ac-reminder { display: grid; grid-template-columns: 40px 1fr auto; gap: var(--space-3); align-items: center; background: var(--surface-raised); border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); max-width: 420px; }
+.ac-reminder__icon { width: 40px; height: 40px; border-radius: var(--radius-pill); display: grid; place-items: center; background: var(--surface-200); color: var(--ink); }
+.ac-reminder__icon svg { width: 20px; height: 20px; }
+.ac-reminder__text { min-width: 0; }
+.ac-reminder__title { margin: 0; font-weight: 700; color: var(--ink); }
+.ac-reminder__when { margin: 0; font-size: 13px; line-height: 18px; color: var(--ink-muted); }
+.ac-reminder--ok .ac-reminder__icon { background: var(--primary-soft); color: var(--success); }
+.ac-reminder--ok .ac-reminder__when { color: var(--success); font-weight: 600; }
+.ac-reminder--warning .ac-reminder__when { color: var(--warning); font-weight: 600; }
+.ac-reminder--warning .ac-reminder__icon { color: var(--warning); }
+.ac-reminder--late .ac-reminder__icon { color: var(--danger); }
+.ac-reminder--late .ac-reminder__when { color: var(--danger); font-weight: 600; }
